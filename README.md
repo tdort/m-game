@@ -1,4 +1,4 @@
-# Monkey Game
+# Monkey Game (CLOSED SOURCE)
 
 A gorilla-movement VR game for **Meta Quest**: no thumbsticks, no buttons, you move by
 pushing off the ground and walls with your hands, swing through tunnels and climb trees.
