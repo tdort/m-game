@@ -19,10 +19,9 @@ Get the newest build from **[Releases](../../releases)**.
 | `MonkeyGame.apk` | Meta Quest |
 | `MonkeyGame-PC-Windows.zip` | Windows PC (keyboard and mouse) |
 | `MonkeyGame-PC-Linux.zip` | Linux PC (keyboard and mouse) |
-| `MonkeyGame-Unity.apk`, `MonkeyGame-Unity-PC-*.zip` | The Unity version (alpha), installs next to the normal one |
 
-Everyone plays together: Quest and PC players, and the normal and Unity versions, can all join
-the same rooms. Use the newest build, because older builds can't connect to the servers.
+Everyone plays together: Quest and PC players can join the same rooms. Use the newest build,
+because older builds can't connect to the servers.
 
 ### Install on Quest
 
@@ -34,6 +33,11 @@ the same rooms. Use the newest build, because older builds can't connect to the 
 4. On the headset: **Library → Unknown Sources → Monkey Game**.
 
 To update, install the new APK the same way. Your settings and rubies stay.
+
+**Coming from 0.3.0 build 10 or older?** Since build 11 the game is made with Unity, and it's a
+separate app on Quest. If you played the normal (not the Unity) version, make an **MG ID** in the
+old one first so you keep your rubies and accessories. Then install the new one, log in, and
+uninstall the old one.
 
 ### Install on PC
 
@@ -56,15 +60,17 @@ computer and press **Tab** to type with your keyboard.
 
 - **JOIN:** type a room code and press ENTER. Anyone who types the same code joins you
   (up to 10 players). **LEAVE** leaves the room.
-- **NAME, COLOR, WEAR:** your name, fur colour and hat.
+- **NAME, WEAR:** your name and what you're wearing.
+- **COLOR:** your fur colour as three numbers from 0 to 9: red, green, blue. Everyone sees it
+  change right away.
 - **MG ID:** log in or make an account (see below).
 - **RAGDOLL, COMFORT, MIC, MIC VOLUME:** settings. COMFORT darkens the edges of your view when
   you move fast, which helps against motion sickness.
 
 ### Ruby shop and MG ID
 
-Follow the **TO RUBY SHOP** tunnel from the forest. Accessories that are out right now are on
-display there: press the button once, then again, to buy one with rubies. You can wear a hat,
+Follow the **TO RUBY SHOP** tunnel from the forest. Statues of you wear the accessories
+that are out right now: press the button once, then again, to buy one with rubies. You can wear a hat,
 something on your face and something round your neck at the same time. You start with 500 rubies
 and get 100 more every day you play.
 
@@ -81,9 +87,12 @@ The game's source code is private. This repository holds the builds.
 
 Monkey Game uses:
 
+- Made with Unity.
+- Khronos OpenXR loader: Apache 2.0 licence.
+- [Open Sans](https://fonts.google.com/specimen/Open+Sans) font: SIL Open Font License 1.1.
+
+Builds up to 0.3.0 build 10 also used:
+
 - [Godot Engine](https://godotengine.org): Copyright (c) 2014-present Godot Engine contributors,
   Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur. MIT licence.
 - [Godot OpenXR Vendors plugin](https://github.com/GodotVR/godot_openxr_vendors): MIT licence.
-- Khronos OpenXR loader: Apache 2.0 licence.
-- [Open Sans](https://fonts.google.com/specimen/Open+Sans) font: SIL Open Font License 1.1.
-- The Unity version is made with Unity.
